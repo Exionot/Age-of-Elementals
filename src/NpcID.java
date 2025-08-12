@@ -1,0 +1,10 @@
+
+public enum NpcID {
+	BLANK,
+	OMINOUS_MAN,
+	BAUSERST_GUARD,
+	MINT_EVERGREEN,
+	NEXXRIN,
+	ALCHEMIST,
+	
+}

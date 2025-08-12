@@ -1,0 +1,8 @@
+
+public enum EnemyID {
+	GOBLIN,
+	WOLF,
+	BAUSERST_GUARD,
+	TREASURE_GOBLIN,
+	CHEST_MIMIC
+}

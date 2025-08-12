@@ -1,0 +1,12 @@
+
+public enum uiName {
+	DIALOGUE_UI,
+	MAIN_UI,
+	DUNGEON_UI,
+	INVENTORY_UI,
+	SKILLS_UI,
+	BATTLE_UI,
+	QUEST_UI,
+	SHOP_UI,
+
+}
